@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Training artefacts and local data
+checkpoints/
+logs/
+runs/
+models/
+video_shards/
+inspection/
+plots/
+jobs/
+*.pt
+*.pth
+*.ckpt
+*.jsonl
+*.mp4
+*.npz
